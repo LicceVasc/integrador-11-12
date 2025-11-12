@@ -1,0 +1,74 @@
+
+
+.logo {
+  color: #F5972A;
+  font-family: "Dancing Script", cursive;
+  font-size: 3rem;
+}
+
+.boasVindas{
+    font-family: "Days One", sans-serif;
+    font-weight: 300;
+}
+.texto{
+    color: #F5972A;
+    font-weight: 300;
+}
+.btnDesconectar{
+    background-color: #9AB2FF;
+    font-family: "Days One", sans-serif;
+    font-size: medium;
+    height: 3rem;
+    width: 8rem;
+    border-radius: 8px;
+}
+.btnInicio{
+    background-color: #9AB2FF;
+    font-family: "Days One", sans-serif;
+    font-size: medium;
+    height: 3rem;
+    width: 6rem;
+    border-radius: 8px;
+
+}
+.redirecionamento-div{
+    display: flex;
+    justify-content: center ;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    background-color: #15183585;
+    width: 80%;
+    height: 28rem;
+    margin: 10rem;
+}
+
+.buttons{
+    display: flex;
+}
+.buttons :hover{
+    background-color: #879ce1;
+    border: 2px solid #a3b8fe;
+}
+.icon-p{
+    background-color: #9AB2FF;
+    border-radius: 50px;
+    margin-left: 1rem;
+    padding: .2rem;
+}
+.icon-n{
+    background-color: #9AB2FF;
+    border-radius: 50px;
+    margin-left: 1rem;
+    height: 1.9rem;
+    padding: .2rem;
+}
+.icons{
+    display: flex;
+    justify-content: end;
+    align-items: end;
+    text-align: end;
+    cursor: pointer;
+    margin-left: 80%;
+}
+
